@@ -7,9 +7,9 @@ Tienda en línea de tecnología hecha con Laravel 13 y MySQL, siguiendo el patr�
 
 ## Integrantes del equipo
 
-- Tomás Gañán — Arquitecto
-- Mateo Gómez
 - Ismael García
+- Tomás Gañán
+- Mateo Gómez
 
 ## Páginas de esta wiki
 
