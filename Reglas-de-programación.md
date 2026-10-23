@@ -55,7 +55,7 @@ Reglas de cumplimiento obligatorio (la "dictadura" del curso). Si un Pull Reques
 21. Si el modelo usa `HasFactory`, existe su Factory real.
 22. Los métodos de negocio no reciben parámetros innecesarios. `checkAvailability()` no recibe cantidad.
 23. Las relaciones se cargan por adelantado (`with()`, `withCount()`, `withSum()`) para evitar consultas repetidas.
-24. Una regla que algo depende de un valor calculado (por ejemplo, ventas o reseñas) se expone con un getter en la sección de métodos no primitivos.
+24. Los valores calculados (por ejemplo ventas o reseñas) se exponen con un getter en la sección de métodos no primitivos, como `getUnitsSold()`
 
 ## Vistas
 
