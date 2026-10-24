@@ -2,7 +2,7 @@
 
 ## 1. Logo del equipo
 
-...
+<img width="500" alt="Logo de Artisan Tech" src="https://github.com/user-attachments/assets/518135ec-ecad-49fb-b59a-ca8407224ac1" />
 
 ## 2. Modelo verbal
 
