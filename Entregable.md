@@ -1,0 +1,27 @@
+# Entregable #1 - Arquitectura MVC
+
+## 1. Logo del equipo
+
+...
+
+## 2. Modelo verbal
+
+**Artisan Tech** es una tienda en línea de productos tecnológicos (laptops, celulares, tabletas, consolas y audio). Permite que un cliente explore el catálogo, busque y filtre por categoría y marca, lea reseñas, arme un carrito y haga pedidos, mientras un administrador gestiona el catálogo desde un panel separado.
+
+**Alcance.** Incluye registro e inicio de sesión, catálogo con búsqueda y filtros, detalle del producto con reseñas, carrito de compras, checkout con descuento automático del stock, historial de pedidos del cliente, rankings de más vendidos y más comentados, panel de administración con la gestión de productos, categorías y marcas, y la interfaz en español e inglés. No incluye pagos en línea, envíos ni la gestión de proveedores.
+
+**Actores.**
+
+- **Visitante:** explora el catálogo, busca, filtra y lee reseñas. Puede armar un carrito, pero necesita iniciar sesión para comprar.
+- **Cliente:** además compra, consulta sus pedidos y deja o borra sus reseñas.
+- **Administrador:** gestiona productos, categorías y marcas, y puede borrar cualquier reseña.
+
+**Beneficio.** El cliente encuentra lo que busca con pocos clics y decide con las opiniones de otros compradores. El negocio mantiene su catálogo y su inventario al día desde un solo lugar, y el descuento automático del stock evita vender más unidades de las que existen.
+
+## 3. Diagrama de clases
+
+...
+
+## 4. Diagrama de arquitectura
+
+...
