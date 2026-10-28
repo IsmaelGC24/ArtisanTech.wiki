@@ -16,7 +16,7 @@ Reglas de cumplimiento obligatorio (la "dictadura" del curso). Si un Pull Reques
 
 ## Controladores
 
-6. Nunca se usa `echo`, `dd()` ni `die()`.
+6. Nunca se usa `echo`, `dd()` ni `die()`. Si se hacen, no se suben a producción.
 7. El controlador no tiene lógica de negocio. Las reglas viven en el modelo (`checkAvailability()`, `canBeDeletedBy()`, `placeFromCart()`) y el controlador solo las llama.
 8. **El controlador habla directo con el modelo.** No hay repositorios, interfaces ni constructores.
 9. **Cero Route Model Binding.** Los métodos reciben `string $id` y buscan manualmente:
