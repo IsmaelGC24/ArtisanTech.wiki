@@ -20,7 +20,7 @@
 
 ## 3. Diagrama de clases
 
-...
+<img width="952" height="816" alt="image" src="https://github.com/user-attachments/assets/7b8dd333-47ab-43ea-9870-4088d154f5a2" />
 
 ## 4. Diagrama de arquitectura
 
