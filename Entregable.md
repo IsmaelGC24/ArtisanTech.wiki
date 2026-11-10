@@ -24,4 +24,4 @@
 
 ## 4. Diagrama de arquitectura
 
-...
+<img width="1472" height="942" alt="image" src="https://github.com/user-attachments/assets/f7788559-300c-4a1b-8f11-bc47a15ded22" />
