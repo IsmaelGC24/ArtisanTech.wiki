@@ -1,4 +1,4 @@
-# Entregable #1 - Arquitectura MVC
+# Entregable #2
 
 ## 1. Logo del equipo
 
