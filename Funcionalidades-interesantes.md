@@ -36,6 +36,20 @@ Muestra los 4 productos activos con más reseñas, con `withCount('reviews')`.
 
 Muestra los 4 productos más vendidos, sumando las cantidades de los pedidos con `withSum('orderItems as units_sold', 'quantity')`.
 
+## Servicios web
+
+### Servicio propio: catálogo en JSON
+
+- **Implementación:** `app/Http/Controllers/Api/ProductApiController.php`, línea 11 (método `index`)
+- **Ruta:** `GET /api/products` → `api.products.index` (`routes/api.php`, línea 5)
+
+Devuelve en JSON los productos activos con stock: id, nombre, descripción, precio, stock, marca, categoría y URL. Lo consume el equipo 3.
+
+### Servicios consumidos
+
+- **Tienda aliada (equipo 1):** `app/Util/AlliedStore.php`, línea 46 (`Http::timeout(3)`). Se muestra en `GET /allied-products` → `allies.index`. Guarda el resultado 60 segundos y conserva una última copia buena, para que la página siga funcionando si el servicio del equipo 1 no responde.
+- **Clima de Medellín (Open-Meteo):** `app/Util/MedellinWeather.php`, línea 27. Se muestra en la barra superior de todas las páginas y, si el servicio falla, simplemente no aparece.
+
 ## Otras funcionalidades
 
 - **Carrito de compras** en sesión (`CartController`) y **checkout** con descuento de stock dentro de una transacción (`Order::placeFromCart()`).
