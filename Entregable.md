@@ -8,7 +8,7 @@
 
 **Artisan Tech** es una tienda en línea de productos tecnológicos (laptops, celulares, tabletas, consolas y audio). Permite que un cliente explore el catálogo, busque y filtre por categoría y marca, lea reseñas, arme un carrito y haga pedidos, mientras un administrador gestiona el catálogo desde un panel separado.
 
-**Alcance.** Incluye registro e inicio de sesión, catálogo con búsqueda y filtros, detalle del producto con reseñas, carrito de compras, checkout con descuento automático del stock, historial de pedidos del cliente, rankings de más vendidos y más comentados, panel de administración con la gestión de productos, categorías y marcas, y la interfaz en español e inglés. No incluye pagos en línea, envíos ni la gestión de proveedores.
+**Alcance.** Incluye registro e inicio de sesión, catálogo con búsqueda y filtros, detalle del producto con reseñas, carrito de compras, checkout con dos métodos de pago (tarjeta y contra entrega, simulados) y descuento automático del stock, historial de pedidos del cliente, rankings de más vendidos y más comentados, panel de administración con la gestión de productos, categorías y marcas, y la interfaz en español e inglés. Además expone un servicio web JSON con el catálogo (`/api/products`) y consume dos servicios externos: el clima de Medellín (Open-Meteo) y la tienda aliada del equipo 1. No incluye pasarelas de pago reales, envíos ni la gestión de proveedores.
 
 **Actores.**
 
