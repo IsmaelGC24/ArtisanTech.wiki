@@ -5,6 +5,14 @@ Tienda en línea de tecnología hecha con Laravel 13 y MySQL, siguiendo el patr�
 - **Repositorio:** https://github.com/IsmaelGC24/ArtisanTech
 - **Cómo ejecutarlo:** está en el `README.md` del repositorio.
 
+## Despliegue
+
+- **Dominio:** http://artisantech.duckdns.org
+- **IP (Google Cloud):** http://34.60.117.225
+- **Servicio web propio (JSON):** http://artisantech.duckdns.org/api/products
+
+El sitio corre en Docker (aplicación + MySQL) y solo se sirve por HTTP.
+
 ## Integrantes del equipo
 
 - Ismael García
