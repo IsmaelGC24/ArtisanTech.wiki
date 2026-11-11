@@ -81,3 +81,14 @@ Reglas de cumplimiento obligatorio (la "dictadura" del curso). Si un Pull Reques
 35. Tablas en plural, columnas en `snake_case`, y `$table->timestamps()` en lugar de declarar las fechas a mano.
 36. Las consultas usan Eloquent. Nunca SQL crudo con datos del usuario.
 37. Los datos de prueba se cargan con seeders (`php artisan migrate:fresh --seed`).
+
+## Excepciones y decisiones de diseño
+
+Estas son las únicas partes del proyecto que no siguen al pie de la letra las reglas de arriba, con su motivo.
+
+1. **Autenticación (reglas 1, 8 y 11).** El login, el registro y la recuperación de contraseña son el scaffold de `laravel/ui` y se dejan como vienen: las rutas salen de `Auth::routes()`, los controladores de `app/Http/Controllers/Auth/*` tienen constructores y `RegisterController` valida con `Validator::make`.
+2. **Interfaz de pagos (regla 8).** `App\Interfaces\PaymentMethod` es la única interfaz del proyecto. Implementa la inversión de dependencias de la Entrega 2: `OrderController` la pide al contenedor con `app(PaymentMethod::class)`, y `AppServiceProvider` entrega `CardPayment` o `CashOnDeliveryPayment` según el campo `payment_method` del checkout.
+3. **Carrito (regla 7).** El carrito no es un modelo: vive en la sesión. Por eso `CartController` arma los renglones, los subtotales y el total a partir de la sesión y de los productos.
+4. **Cambio de idioma (regla 11).** `LanguageController` no usa Form Request: comprueba que el idioma esté en `config('app.available_locales')` y responde 404 si no.
+5. **Servicio web propio (regla 10).** `Api/ProductApiController` devuelve JSON y no usa `$viewData`, porque no renderiza ninguna vista.
+6. **Migración de `orders` (regla 34).** La columna `payment_method` se agregó dentro de la migración original `create_orders_table` durante la Entrega 2, en vez de crear una migración nueva. Quien tenga una base de datos creada antes de ese cambio debe reconstruirla con `php artisan migrate:fresh --seed`, como indica el `README.md`. De aquí en adelante, todo cambio de esquema va en una migración nueva.
