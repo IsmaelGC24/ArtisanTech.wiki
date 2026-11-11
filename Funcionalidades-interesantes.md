@@ -55,3 +55,5 @@ Devuelve en JSON los productos activos con stock: id, nombre, descripción, prec
 - **Carrito de compras** en sesión (`CartController`) y **checkout** con descuento de stock dentro de una transacción (`Order::placeFromCart()`).
 - **Reseñas** que el autor o un administrador pueden borrar (`Review::canBeDeletedBy()`).
 - **Cambio de idioma** español e inglés (`LanguageController` y el middleware `SetLocale`).
+
+- **Métodos de pago con inversión de dependencias:** el pedido depende de la interfaz `PaymentMethod` (`CardPayment` deja el pedido como `paid` y `CashOnDeliveryPayment` como `pending`). El controlador la obtiene en `OrderController`, línea 46.
