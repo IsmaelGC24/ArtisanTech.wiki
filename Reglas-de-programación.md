@@ -18,7 +18,7 @@ Reglas de cumplimiento obligatorio (la "dictadura" del curso). Si un Pull Reques
 
 6. Nunca se usa `echo`, `dd()` ni `die()`. Si se hacen, no se suben a producción.
 7. El controlador no tiene lógica de negocio. Las reglas viven en el modelo (`checkAvailability()`, `canBeDeletedBy()`, `placeFromCart()`) y el controlador solo las llama.
-8. **El controlador habla directo con el modelo.** No hay repositorios, interfaces ni constructores.
+8. **El controlador habla directo con el modelo.** No hay repositorios ni constructores. La única interfaz es `PaymentMethod` (inversión de dependencias de los métodos de pago): el controlador la pide al contenedor con `app(PaymentMethod::class)` y `AppServiceProvider` decide qué clase entrega, según el método elegido en el checkout.
 9. **Cero Route Model Binding.** Los métodos reciben `string $id` y buscan manualmente:
    ```php
    public function edit(string $id): View
